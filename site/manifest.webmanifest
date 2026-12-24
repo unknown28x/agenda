@@ -1,0 +1,1 @@
+{"name":"Mon agenda","short_name":"Agenda","lang":"fr","start_url":"./","scope":"./","display":"standalone","background_color":"#f6f9f7","theme_color":"#0f5434","icons":[{"src":"icone-192.png","sizes":"192x192","type":"image/png"},{"src":"icone-512.png","sizes":"512x512","type":"image/png"},{"src":"icone-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
