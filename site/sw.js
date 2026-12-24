@@ -1,4 +1,4 @@
-const CACHE = 'agenda-1', FICHIERS = ['./', 'app.css', 'app.js', 'donnees.js', 'moteur.js', 'config.js', 'supabase.js', 'police.woff2', 'manifest.webmanifest', 'icone-192.png'];
+const CACHE = 'agenda-2', FICHIERS = ['./', 'app.css', 'app.js', 'donnees.js', 'moteur.js', 'guides.js', 'config.js', 'supabase.js', 'police.woff2', 'manifest.webmanifest', 'icone-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('agenda-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 // Réseau d'abord, copie locale sans connexion. Les données ne passent pas ici.
