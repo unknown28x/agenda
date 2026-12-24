@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Agenda</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://*.supabase.co; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f5434"><meta name="apple-mobile-web-app-title" content="Agenda">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-180.png">
+<link rel="stylesheet" href="app.css"><script type="module" src="app.js"></script>
+</head>
+<body>
+<nav id="menu" hidden aria-label="Menu">
+<a href="#agenda"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 2.8v4M16 2.8v4"/></svg>Agenda</a>
+<a href="#projets"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V4M16 20v-7M21 20H3"/></svg>Projets</a>
+<a href="#plus"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Plus</a>
+</nav>
+<main id="page"><p class="vide">Ouverture…</p></main>
+<dialog id="dlg" tabindex="-1" aria-labelledby="dt"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
