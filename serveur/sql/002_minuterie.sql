@@ -1,4 +1,4 @@
--- Toutes les 5 minutes, le serveur regarde s'il y a un rappel à envoyer. __ADRESSE__ = adresse du projet.
+-- Toutes les 5 minutes, le serveur regarde s'il y a un rappel à envoyer. __ADRESSE__ = adresse du projet, à remplacer avant de lancer.
 create extension if not exists pg_cron;
 create extension if not exists pg_net;
 select cron.schedule('rappels', '*/5 * * * *', $$
